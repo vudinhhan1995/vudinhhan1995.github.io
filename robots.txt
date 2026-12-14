@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vudinhhan1995.github.io/sitemap.xml

@@ -1,0 +1,10 @@
+# Never commit secrets or signing material
+*.jks
+*.keystore
+*.pem
+*.p12
+.env
+.env.*
+local.properties
+google-services.json
+KEY.txt
