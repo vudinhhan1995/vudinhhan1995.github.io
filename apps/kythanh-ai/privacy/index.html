@@ -88,7 +88,7 @@
 <ul>
 <li>Dữ liệu của ứng dụng nằm trong bộ nhớ riêng mà Android không cho ứng dụng khác đọc.</li>
 <li>Mô hình AI giải thích được tải qua HTTPS. Dữ liệu do SDK quảng cáo của Google gửi đi được mã hoá khi truyền bằng TLS.</li>
-<li>Ứng dụng chỉ xin quyền nhạy cảm là Camera, và chỉ dùng khi bạn chụp bàn cờ.</li>
+<li>Quyền Camera chỉ dùng khi bạn chụp bàn cờ. Trên Android 9 trở xuống, ứng dụng còn khai báo quyền bộ nhớ, chỉ phục vụ việc chụp và chọn ảnh bàn cờ; từ Android 10 không dùng quyền này.</li>
 </ul>
 
 <h2>8. Thay đổi chính sách</h2>
@@ -149,7 +149,7 @@
 <ul>
 <li>The app's data is kept in private storage that Android does not let other apps read.</li>
 <li>The AI explanation model is downloaded over HTTPS. Data sent by Google's ads SDK is encrypted in transit with TLS.</li>
-<li>The only sensitive permission the app requests is Camera, used only when you photograph a board.</li>
+<li>The Camera permission is used only when you photograph a board. On Android 9 and below the app also declares the storage permission, only for taking and picking board photos; it is not used on Android 10 and later.</li>
 </ul>
 
 <h2>8. Changes</h2>
