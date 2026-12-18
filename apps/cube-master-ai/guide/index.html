@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang="vi" data-title-vi="Hướng dẫn Cube Master AI · HanBass Dev" data-title-en="Cube Master AI guide · HanBass Dev">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hướng dẫn Cube Master AI · HanBass Dev</title>
+<meta name="description" content="Hướng dẫn sử dụng Cube Master AI: quét khối 3×3, làm theo lời giải 3D, chơi và học. How to use Cube Master AI: scan, solve, play and learn.">
+<meta name="theme-color" content="#f7f7f4">
+<link rel="canonical" href="https://vudinhhan1995.github.io/apps/cube-master-ai/guide/">
+<meta property="og:title" content="Hướng dẫn Cube Master AI · HanBass Dev">
+<meta property="og:description" content="Hướng dẫn sử dụng Cube Master AI: quét khối 3×3, làm theo lời giải 3D, chơi và học. How to use Cube Master AI: scan, solve, play and learn.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vudinhhan1995.github.io/apps/cube-master-ai/guide/">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<script>(function(){var d=document.documentElement,l,t;try{l=localStorage.getItem('lang');t=localStorage.getItem('theme')}catch(e){}if(l!=='vi'&&l!=='en'){l=(navigator.language||'vi').toLowerCase().indexOf('vi')===0?'vi':'en'}if(t!=='dark'&&t!=='light'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}d.setAttribute('data-lang',l);d.setAttribute('lang',l);d.setAttribute('data-theme',t)})();</script>
+<link rel="stylesheet" href="/assets/css/style.css">
+<script src="/assets/js/main.js" defer></script>
+<style>
+.guide-step{display:grid;gap:8px 28px;align-items:start;margin-bottom:20px}
+.guide-step ol{padding-left:22px;margin-top:8px}
+.guide-step h3:first-child{margin-top:8px}
+.guide-shot{width:200px;height:auto;border-radius:16px;margin:4px auto 0}
+@media(min-width:640px){.guide-step{grid-template-columns:1fr 200px}}
+.guide h2{scroll-margin-top:70px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main"><span data-l="vi">Bỏ qua tới nội dung</span><span data-l="en">Skip to content</span></a>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">H</span><span>HanBass Dev</span></a>
+    <nav class="nav-links" aria-label="Main"><a href="/"><span data-l="vi">Trang chủ</span><span data-l="en">Home</span></a><a href="/apps/" aria-current="page"><span data-l="vi">Ứng dụng</span><span data-l="en">Apps</span></a><a href="/privacy/"><span data-l="vi">Quyền riêng tư</span><span data-l="en">Privacy</span></a><a href="/support/"><span data-l="vi">Hỗ trợ</span><span data-l="en">Support</span></a></nav>
+    <div class="nav-tools">
+      <button class="icon-btn" type="button" data-action="lang" aria-label="Switch language"><span data-lang-label>EN</span></button>
+      <button class="icon-btn" type="button" data-action="theme" aria-label="Dark / light"><svg class="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="icon-btn menu-btn" type="button" data-action="menu" aria-expanded="false" aria-controls="mobile-nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav class="container mobile-nav" id="mobile-nav" aria-label="Mobile"><a href="/"><span data-l="vi">Trang chủ</span><span data-l="en">Home</span></a><a href="/apps/" aria-current="page"><span data-l="vi">Ứng dụng</span><span data-l="en">Apps</span></a><a href="/privacy/"><span data-l="vi">Quyền riêng tư</span><span data-l="en">Privacy</span></a><a href="/support/"><span data-l="vi">Hỗ trợ</span><span data-l="en">Support</span></a></nav>
+</header>
+<main id="main">
+<div class="container breadcrumb"><a href="/apps/"><span data-l="vi">Ứng dụng</span><span data-l="en">Apps</span></a> / <a href="/apps/cube-master-ai/">Cube Master AI</a> / <span data-l="vi">Hướng dẫn</span><span data-l="en">Guide</span></div>
+<article class="section container prose guide">
+<h1><span data-l="vi">Hướng dẫn sử dụng Cube Master AI</span><span data-l="en">How to use Cube Master AI</span></h1>
+
+<div data-l="vi" lang="vi">
+<div class="notice">Bắt đầu nhanh: có khối thật thì bấm <strong>Quét khối của tôi</strong> ở Trang chủ. Không có khối thật thì mở tab <strong>Chơi</strong>.</div>
+<nav class="toc" aria-label="Mục lục"><ol><li><a href="#quet">Quét khối thật</a></li><li><a href="#nhap-mau">Nhập màu bằng tay</a></li><li><a href="#loi-giai">Làm theo lời giải</a></li><li><a href="#ky-hieu">Ký hiệu các nước xoay</a></li><li><a href="#choi">Chơi trên điện thoại</a></li><li><a href="#hoc">Học tự giải</a></li><li><a href="#luot">Lượt miễn phí và Premium</a></li><li><a href="#cai-dat">Cài đặt hữu ích</a></li><li><a href="#su-co">Khi gặp trục trặc</a></li></ol></nav>
+
+<h2 id="quet">1. Quét khối thật</h2>
+<div class="guide-step"><div><ol>
+<li>Ở Trang chủ, bấm <strong>Quét khối của tôi</strong> và cho phép dùng camera.</li>
+<li>Đưa trọn một mặt bất kỳ vào khung và giữ yên. App tự chụp khi đọc rõ; bạn cũng có thể bấm nút chụp.</li>
+<li>Xoay khối theo hình hướng dẫn cho đủ 6 mặt: bốn mặt xung quanh, rồi mặt trên và mặt dưới.</li>
+<li>Xem lại màu. Chạm vào mặt bị sai để quét lại, hoặc bấm <strong>Sửa màu</strong>.</li>
+<li>Bấm <strong>Giải</strong>.</li></ol>
+<p><strong>Mẹo:</strong> quét ở nơi đủ sáng và không bị chói. Đừng xoay tầng nào của khối trong lúc quét.</p></div><img class="guide-shot" src="/assets/img/cube-master-ai-vi-1.webp?v=7" width="540" height="960" loading="lazy" alt="Trang chủ với nút Quét khối của tôi"></div>
+
+<h2 id="nhap-mau">2. Nhập màu bằng tay</h2>
+<div class="guide-step"><div><ol>
+<li>Ở Trang chủ, bấm <strong>Nhập màu</strong>.</li>
+<li>Chọn một màu ở dưới rồi chạm vào từng ô cho giống khối của bạn. Ô ở giữa mỗi mặt là cố định.</li>
+<li>Chuyển mặt bằng mũi tên hai bên. Mỗi màu phải có đúng 9 ô.</li>
+<li>Ô nháy đỏ là ô cần xem lại. Khi không còn lỗi, bấm <strong>Giải</strong>.</li></ol></div><img class="guide-shot" src="/assets/img/cube-master-ai-vi-4.webp?v=6" width="540" height="960" loading="lazy" alt="Màn Nhập màu, ô sai nháy đỏ"></div>
+
+<h2 id="loi-giai">3. Làm theo lời giải</h2>
+<div class="guide-step"><div><ol>
+<li>Cầm khối đúng như app nhắc, ví dụ: trắng ở trên, xanh lá phía trước. Giữ nguyên cách cầm này tới khi xong.</li>
+<li>Xoay tầng có mũi tên, theo chiều mũi tên. <strong>×2</strong> nghĩa là xoay hai lần.</li>
+<li>Bấm nút tròn lớn để sang bước tiếp theo. Bạn cũng có thể quay lại một bước, cho app tự chạy hoặc đổi tốc độ.</li></ol>
+<p>Lỡ xoay nhầm và khối không còn giống trong app? Quét lại khối là có lời giải mới.</p></div><img class="guide-shot" src="/assets/img/cube-master-ai-vi-2.webp?v=6" width="540" height="960" loading="lazy" alt="Lời giải 3D với mũi tên chỉ bước xoay"></div>
+
+<h2 id="ky-hieu">4. Ký hiệu các nước xoay</h2>
+<table><thead><tr><th>Ký hiệu</th><th>Tầng cần xoay</th></tr></thead><tbody>
+<tr><td><strong>U</strong> / <strong>D</strong></td><td>Trên / dưới</td></tr>
+<tr><td><strong>R</strong> / <strong>L</strong></td><td>Phải / trái</td></tr>
+<tr><td><strong>F</strong> / <strong>B</strong></td><td>Trước / sau</td></tr>
+<tr><td><strong>M</strong>, <strong>E</strong>, <strong>S</strong></td><td>Các tầng giữa (chỉ gặp khi chơi)</td></tr></tbody></table>
+<p>Chỉ có chữ cái: xoay một phần tư vòng theo chiều kim đồng hồ, như khi bạn nhìn thẳng vào mặt đó. Có dấu <strong>′</strong>: xoay ngược chiều kim đồng hồ. Có số <strong>2</strong>: xoay nửa vòng.</p>
+
+<h2 id="choi">5. Chơi trên điện thoại</h2>
+<div class="guide-step"><div><ol>
+<li>Mở tab <strong>Chơi</strong> rồi bấm <strong>Chơi</strong>. Mục tiêu là đưa mỗi mặt về một màu.</li>
+<li>Vuốt trên một ô màu: hàng đó xoay theo ngón tay. Kéo bên ngoài khối để xem các mặt khác.</li>
+<li>Giờ tự chạy từ lần xoay đầu tiên và tự dừng khi giải xong.</li>
+<li>Bí thì bấm <strong>Gợi ý</strong> rồi xoay theo mũi tên. Lượt có dùng gợi ý không tính vào điểm cao nhất.</li></ol>
+<p><strong>Hoàn tác</strong> lùi một nước. <strong>Đặt lại</strong> đưa khối và đồng hồ về ban đầu. Dấu <strong>?</strong> mở lại cách chơi.</p></div><img class="guide-shot" src="/assets/img/cube-master-ai-vi-3.webp?v=8" width="540" height="960" loading="lazy" alt="Đang chơi trên điện thoại với đồng hồ và gợi ý"></div>
+<div class="guide-step"><div><h3>Thử thách hôm nay</h3><p>Mỗi ngày có một khối mới. Bấm <strong>Thử thách hôm nay</strong> trong tab Chơi, hoặc <strong>Thử thách ngày</strong> ở Trang chủ.</p>
+<h3>Thống kê</h3><ul><li><strong>Tốt nhất</strong>: lượt nhanh nhất không dùng gợi ý.</li><li><strong>Ao5, Ao12</strong>: trung bình 5 hoặc 12 lượt gần nhất không dùng gợi ý, bỏ lượt nhanh nhất và chậm nhất.</li><li><strong>Lượt chơi</strong>: số khối bạn đã tự giải trên điện thoại.</li></ul></div><img class="guide-shot" src="/assets/img/cube-master-ai-vi-5.webp?v=1" width="540" height="960" loading="lazy" alt="Thử thách hôm nay trong tab Chơi"></div>
+
+<h2 id="hoc">6. Học tự giải</h2>
+<div class="guide-step"><div><p>Tab <strong>Học</strong> có 13 bài, đi từ làm quen với khối và các nước cơ bản. Hãy học lần lượt từ bài 1.</p>
+<p>Trong bài có khối 3D minh họa: bấm phát để xem, chạm vào một nước để xem riêng nước đó, kéo khối để ngắm từ phía khác.</p></div><img class="guide-shot" src="/assets/img/cube-master-ai-vi-6.webp?v=1" width="540" height="960" loading="lazy" alt="Lộ trình 13 bài học"></div>
+
+<h2 id="luot">7. Lượt miễn phí và Premium</h2>
+<ul><li>Mỗi ngày có 10 lượt giải và 5 gợi ý miễn phí, làm mới lúc nửa đêm.</li><li>Hết lượt thì xem quảng cáo để nhận thêm. Cần có mạng và xem tới hết quảng cáo.</li><li>Premium bỏ giới hạn, bỏ quảng cáo và mở thêm kiểu khối.</li><li>Đổi điện thoại? Vào Cài đặt và bấm <strong>Khôi phục giao dịch mua</strong>, dùng đúng tài khoản Google đã mua.</li></ul>
+
+<h2 id="cai-dat">8. Cài đặt hữu ích</h2>
+<ul><li><strong>Ngôn ngữ</strong>: 8 ngôn ngữ, có tiếng Việt.</li><li><strong>Hiện chữ cái trên ô màu</strong>: hữu ích nếu bạn khó phân biệt màu.</li><li><strong>Hướng dẫn bằng giọng nói</strong>: app đọc từng bước cho bạn.</li><li><strong>Tự động chụp</strong>: tắt đi nếu bạn muốn tự bấm chụp.</li><li><strong>Giao diện</strong> sáng hoặc tối, và kiểu khối.</li></ul>
+
+<h2 id="su-co">9. Khi gặp trục trặc</h2>
+<ul><li><strong>Đọc nhầm màu, nhất là đỏ và cam:</strong> ra chỗ sáng hơn, tránh đèn vàng, rồi quét lại mặt đó hoặc sửa bằng tay.</li>
+<li><strong>“Hơi tối” hoặc “Bị chói”:</strong> bật đèn pin, hoặc nghiêng khối một chút.</li>
+<li><strong>Không thấy khối 3×3:</strong> đưa trọn một mặt vào khung và lại gần hơn. App chỉ đọc khối 3×3.</li>
+<li><strong>Sáu mặt không cùng một khối:</strong> có thể bạn đã xoay một tầng trong lúc quét, hoặc quét một mặt hai lần. Hãy quét lại cả 6 mặt.</li>
+<li><strong>Vuốt mà khối không xoay:</strong> vuốt dọc theo cạnh của ô, hoặc vuốt trên một mặt khác có cùng hàng đó.</li>
+<li><strong>Camera không mở:</strong> cho phép app dùng camera trong cài đặt điện thoại, và đóng app khác đang dùng camera.</li></ul>
+<p>Vẫn chưa được? <a href="/support/">Liên hệ hỗ trợ</a>.</p>
+</div><div data-l="en" lang="en">
+<div class="notice">Quick start: if you have a real cube, tap <strong>Scan My Cube</strong> on the home screen. No cube at hand? Open the <strong>Play</strong> tab.</div>
+<nav class="toc" aria-label="Contents"><ol><li><a href="#scan">Scan a real cube</a></li><li><a href="#enter-colors">Enter the colors by hand</a></li><li><a href="#solution">Follow the solution</a></li><li><a href="#notation">What the letters mean</a></li><li><a href="#play">Play on your phone</a></li><li><a href="#learn">Learn to solve it yourself</a></li><li><a href="#free">Free solves and Premium</a></li><li><a href="#settings">Useful settings</a></li><li><a href="#problems">If something goes wrong</a></li></ol></nav>
+
+<h2 id="scan">1. Scan a real cube</h2>
+<div class="guide-step"><div><ol>
+<li>On the home screen, tap <strong>Scan My Cube</strong> and allow the camera.</li>
+<li>Put any one side in the frame and hold it still. The app captures it once it reads clearly; you can also tap the capture button.</li>
+<li>Turn the cube as the picture shows until all 6 sides are done: the four sides around, then the top and the bottom.</li>
+<li>Check the colors. Tap a wrong side to scan it again, or tap <strong>Fix colors</strong>.</li>
+<li>Tap <strong>Solve</strong>.</li></ol>
+<p><strong>Tip:</strong> scan in good light without glare. Do not turn any layer of the cube while scanning.</p></div><img class="guide-shot" src="/assets/img/cube-master-ai-en-1.webp?v=6" width="540" height="960" loading="lazy" alt="Home screen with the Scan My Cube button"></div>
+
+<h2 id="enter-colors">2. Enter the colors by hand</h2>
+<div class="guide-step"><div><ol>
+<li>On the home screen, tap <strong>Enter Colors</strong>.</li>
+<li>Pick a color at the bottom, then tap the squares to match your cube. The center of each side is fixed.</li>
+<li>Use the arrows to change sides. Every color must have exactly 9 squares.</li>
+<li>A square that flashes red needs another look. When no errors are left, tap <strong>Solve</strong>.</li></ol></div><img class="guide-shot" src="/assets/img/cube-master-ai-en-4.webp?v=6" width="540" height="960" loading="lazy" alt="Enter Colors screen, a wrong square flashes red"></div>
+
+<h2 id="solution">3. Follow the solution</h2>
+<div class="guide-step"><div><ol>
+<li>Hold the cube the way the app says, for example white on top and green in front. Keep holding it that way until the end.</li>
+<li>Turn the layer with the arrow, the way the arrow points. <strong>×2</strong> means turn it twice.</li>
+<li>Tap the large round button for the next step. You can also go back a step, let the app play by itself or change the speed.</li></ol>
+<p>Made a wrong turn and your cube no longer matches? Scan it again to get a new solution.</p></div><img class="guide-shot" src="/assets/img/cube-master-ai-en-2.webp?v=6" width="540" height="960" loading="lazy" alt="3D solution with an arrow for the turn"></div>
+
+<h2 id="notation">4. What the letters mean</h2>
+<table><thead><tr><th>Letter</th><th>Layer to turn</th></tr></thead><tbody>
+<tr><td><strong>U</strong> / <strong>D</strong></td><td>Top / bottom</td></tr>
+<tr><td><strong>R</strong> / <strong>L</strong></td><td>Right / left</td></tr>
+<tr><td><strong>F</strong> / <strong>B</strong></td><td>Front / back</td></tr>
+<tr><td><strong>M</strong>, <strong>E</strong>, <strong>S</strong></td><td>The middle layers (only when you play)</td></tr></tbody></table>
+<p>A letter alone is a quarter turn clockwise, as if you were looking straight at that side. With <strong>′</strong> it is counterclockwise. With <strong>2</strong> it is a half turn.</p>
+
+<h2 id="play">5. Play on your phone</h2>
+<div class="guide-step"><div><ol>
+<li>Open the <strong>Play</strong> tab and tap <strong>Play</strong>. The goal is to make every side one color.</li>
+<li>Swipe across a colored square: its row turns with your finger. Drag beside the cube to see the other sides.</li>
+<li>The time starts with your first turn and stops when the cube is solved.</li>
+<li>Stuck? Tap <strong>Hint</strong> and follow the arrow. Solves with hints are not high scores.</li></ol>
+<p><strong>Undo</strong> takes back one turn. <strong>Reset</strong> puts the cube and the clock back to the start. <strong>?</strong> opens the guide again.</p></div><img class="guide-shot" src="/assets/img/cube-master-ai-en-3.webp?v=8" width="540" height="960" loading="lazy" alt="Playing on the phone with clock and hint"></div>
+<div class="guide-step"><div><h3>Today's challenge</h3><p>There is a new cube every day. Tap <strong>Today's challenge</strong> in the Play tab, or <strong>Daily Challenge</strong> on the home screen.</p>
+<h3>Statistics</h3><ul><li><strong>Best time</strong>: your fastest solve without hints.</li><li><strong>Ao5, Ao12</strong>: the average of your last 5 or 12 solves without hints, leaving out the fastest and the slowest.</li><li><strong>Games</strong>: cubes you solved yourself on the phone.</li></ul></div><img class="guide-shot" src="/assets/img/cube-master-ai-en-5.webp?v=1" width="540" height="960" loading="lazy" alt="Today's challenge in the Play tab"></div>
+
+<h2 id="learn">6. Learn to solve it yourself</h2>
+<div class="guide-step"><div><p>The <strong>Learn</strong> tab has 13 lessons, starting with the parts of the cube and the basic moves. Take them in order from lesson 1.</p>
+<p>Each lesson shows a 3D cube: press play to watch, tap a move to see only that move, and drag the cube to look around.</p></div><img class="guide-shot" src="/assets/img/cube-master-ai-en-6.webp?v=1" width="540" height="960" loading="lazy" alt="Path of 13 lessons"></div>
+
+<h2 id="free">7. Free solves and Premium</h2>
+<ul><li>You get 10 free solves and 5 free hints a day. They refill at midnight.</li><li>Out of solves or hints? Watch an ad for more. You need internet and have to watch the ad to the end.</li><li>Premium removes the limits and the ads and adds more cube styles.</li><li>New phone? Open Settings and tap <strong>Restore purchases</strong>, with the Google account you bought it with.</li></ul>
+
+<h2 id="settings">8. Useful settings</h2>
+<ul><li><strong>Language</strong>: 8 languages.</li><li><strong>Color letters on stickers</strong>: helps if colors are hard to tell apart.</li><li><strong>Voice guidance</strong>: the app reads each step aloud.</li><li><strong>Auto capture</strong>: turn it off if you prefer to tap the button yourself.</li><li><strong>Appearance</strong>: light or dark, and the cube style.</li></ul>
+
+<h2 id="problems">9. If something goes wrong</h2>
+<ul><li><strong>Wrong colors, most often red and orange:</strong> move to better light, away from yellow lamps, then scan that side again or fix it by hand.</li>
+<li><strong>“Too dark” or “Too much glare”:</strong> turn on the flashlight, or tilt the cube a bit.</li>
+<li><strong>No cube found:</strong> put one whole side in the frame and move closer. The app reads 3×3 cubes only.</li>
+<li><strong>The 6 faces are not from one cube:</strong> a layer was probably turned while scanning, or one side was scanned twice. Scan all 6 sides again.</li>
+<li><strong>You swipe but nothing turns:</strong> swipe along the edge of the square, or swipe the same row from another side.</li>
+<li><strong>The camera does not open:</strong> allow the camera for this app in the phone's settings, and close other apps that use it.</li></ul>
+<p>Still stuck? <a href="/support/">Contact support</a>.</p>
+</div>
+</article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><strong style="color:var(--text)">HanBass Dev</strong><br><span data-l="vi">Nhà phát triển ứng dụng Android độc lập tại Việt Nam.</span><span data-l="en">Independent Android app developer based in Vietnam.</span></div>
+      <div><h4><span data-l="vi">Ứng dụng</span><span data-l="en">Apps</span></h4><ul>
+        <li><a href="/apps/kythanh-ai/">Kỳ Thánh AI</a></li>
+        <li><a href="/apps/cube-master-ai/">Cube Master AI</a></li>
+        <li><a href="/apps/farm-fun-world/">Farm Fun World</a></li>
+        <li><a href="/apps/"><span data-l="vi">Tất cả ứng dụng</span><span data-l="en">All apps</span></a></li></ul></div>
+      <div><h4><span data-l="vi">Pháp lý</span><span data-l="en">Legal</span></h4><ul>
+        <li><a href="/privacy/"><span data-l="vi">Quyền riêng tư</span><span data-l="en">Privacy</span></a></li>
+        <li><a href="/terms/"><span data-l="vi">Điều khoản dịch vụ</span><span data-l="en">Terms of Service</span></a></li>
+        <li><a href="/app-ads.txt">app-ads.txt</a></li></ul></div>
+      <div><h4><span data-l="vi">Liên hệ</span><span data-l="en">Contact</span></h4><ul>
+        <li><a href="/support/"><span data-l="vi">Hỗ trợ</span><span data-l="en">Support</span></a></li>
+        <li><a href="mailto:vudinhhanbass@gmail.com">Email</a></li></ul></div>
+    </div>
+    <p class="copyright">© <span data-year>2026</span> HanBass Dev. <span data-l="vi">Bảo lưu mọi quyền.</span><span data-l="en">All rights reserved.</span></p>
+  </div>
+</footer>
+</body>
+</html>
