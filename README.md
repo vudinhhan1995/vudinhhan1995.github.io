@@ -10,6 +10,7 @@ Static site (HTML, CSS, plain JS). It is deployed to GitHub Pages by `.github/wo
 | `/apps/kythanh-ai/privacy/` | Kỳ Thánh AI privacy policy |
 | `/apps/cube-master-ai/privacy/` | Cube Master AI privacy policy |
 | `/apps/farm-fun-world/privacy/` | Farm Fun World privacy policy |
+| `/apps/lifemind-ai/privacy/` | LifeMind AI privacy policy |
 | `/terms/` | Terms of Service |
 | `/support/` (`#delete`) | Support and data deletion |
 
