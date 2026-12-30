@@ -23,7 +23,7 @@
   function applyTheme(theme) {
     root.setAttribute('data-theme', theme);
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute('content', theme === 'dark' ? '#111214' : '#f7f7f4');
+    if (meta) meta.setAttribute('content', theme === 'dark' ? '#111214' : '#ffffff');
   }
 
   applyLang(root.getAttribute('data-lang') || 'vi');
