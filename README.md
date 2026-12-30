@@ -8,6 +8,7 @@ Static site (HTML, CSS, plain JS). It is deployed to GitHub Pages by `.github/wo
 | --- | --- |
 | `/app-ads.txt` | AdMob authorised sellers (publisher pub-6010642636029106) |
 | `/apps/kythanh-ai/privacy/` | Kỳ Thánh AI privacy policy |
+| `/apps/kythanh-ai/huong-dan/` | Kỳ Thánh AI guides (Vietnamese) |
 | `/apps/cube-master-ai/privacy/` | Cube Master AI privacy policy |
 | `/apps/farm-fun-world/privacy/` | Farm Fun World privacy policy |
 | `/apps/lifemind-ai/privacy/` | LifeMind AI privacy policy |
